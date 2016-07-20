@@ -73,6 +73,21 @@ POST /repos/:owner/:repo/labels
 }
 ```
 
+##### Response
+
+```
+Status: 201 Created
+Content-Type: application/json
+```
+
+```json
+{
+  "id": 6,
+  "name": "Help Wanted",
+  "color": "#006b75"
+}
+```
+
 ## Edit a label
 
 Issue owners and users with write access can edit an issue.
@@ -84,3 +99,18 @@ PATCH /repos/:owner/:repo/labels/:index
 ##### Parameters
 
 Same as create label, leave value empty to remain unchanged.
+
+##### Response
+
+```
+Status: 200 OK
+Content-Type: application/json
+```
+
+```json
+{
+  "id": 6,
+  "name": "Help Wanted",
+  "color": "#006b75"
+}
+```
