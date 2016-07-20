@@ -98,7 +98,21 @@ PATCH /repos/:owner/:repo/labels/:index
 
 ##### Parameters
 
-Same as create label, leave value empty to remain unchanged.
+|Name|Type|Description|
+|----|----|-----------|
+|name|string|The name of the label|
+|color|string|The label color as a hex value e.g, #006b75 |
+
+If a parameter is empty, that part of the label will remain unchanged
+
+##### Example
+
+```json
+{
+  "name": "Help Wanted",
+  "color": "#006b75"
+}
+```
 
 ##### Response
 
@@ -113,4 +127,18 @@ Content-Type: application/json
   "name": "Help Wanted",
   "color": "#006b75"
 }
+```
+
+## Delete a label
+
+Only users with write access to a repository can delete labels.
+
+```
+DELETE /repos/:owner/:repo/labels/:id
+```
+
+##### Response
+
+```
+Status: 204 No Content
 ```
