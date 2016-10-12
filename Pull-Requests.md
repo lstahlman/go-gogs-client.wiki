@@ -473,7 +473,7 @@ Content-Type: application/json
 }
 ```
 
-## Merge a Pull Request
+## Merge a pull request
 
 Only users with write access to a repository can perform this action.
 
@@ -503,7 +503,7 @@ All other errors:
 Status: 500 Internal Server Error
 ```
 
-## Check if a Pull Request is Merged
+## Check if a pull request is merged
 
 ```
 GET /repos/:owner/:repo/pulls/:id/merge
